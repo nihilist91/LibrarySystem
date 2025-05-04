@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "Launch WinForms App",
+        "type": "coreclr",
+        "request": "launch",
+        "preLaunchTask": "build",             // run the task above first
+        "program": "${workspaceFolder}/LibrarySystem/bin/Debug/library.exe",
+        "args": [],
+        "cwd": "${workspaceFolder}",
+        "console": "internalConsole",
+        "stopAtEntry": false
+      }
+    ]
+  }
+  

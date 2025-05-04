@@ -1,0 +1,151 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\stefa\\source\\repos\\bibleo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59EAEB5D-849F-4755-95DF-3485E2F07AAB}|testinterface\\library.csproj|c:\\users\\stefa\\source\\repos\\bibleo\\testinterface\\addbook.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59EAEB5D-849F-4755-95DF-3485E2F07AAB}|testinterface\\library.csproj|solutionrelative:testinterface\\addbook.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59EAEB5D-849F-4755-95DF-3485E2F07AAB}|testinterface\\library.csproj|C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\searchbooks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59EAEB5D-849F-4755-95DF-3485E2F07AAB}|testinterface\\library.csproj|solutionrelative:testinterface\\searchbooks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59EAEB5D-849F-4755-95DF-3485E2F07AAB}|testinterface\\library.csproj|C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\searchbooks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59EAEB5D-849F-4755-95DF-3485E2F07AAB}|testinterface\\library.csproj|solutionrelative:testinterface\\searchbooks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59EAEB5D-849F-4755-95DF-3485E2F07AAB}|testinterface\\library.csproj|C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59EAEB5D-849F-4755-95DF-3485E2F07AAB}|testinterface\\library.csproj|solutionrelative:testinterface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59EAEB5D-849F-4755-95DF-3485E2F07AAB}|testinterface\\library.csproj|c:\\users\\stefa\\source\\repos\\bibleo\\testinterface\\addstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59EAEB5D-849F-4755-95DF-3485E2F07AAB}|testinterface\\library.csproj|solutionrelative:testinterface\\addstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59EAEB5D-849F-4755-95DF-3485E2F07AAB}|testinterface\\library.csproj|C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\addstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59EAEB5D-849F-4755-95DF-3485E2F07AAB}|testinterface\\library.csproj|solutionrelative:testinterface\\addstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59EAEB5D-849F-4755-95DF-3485E2F07AAB}|testinterface\\library.csproj|C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\searchstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59EAEB5D-849F-4755-95DF-3485E2F07AAB}|testinterface\\library.csproj|solutionrelative:testinterface\\searchstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\QueryDbFiles\\bibleo.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:testinterface\\QueryDbFiles\\bibleo.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddBook.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\AddBook.Designer.cs",
+              "RelativeDocumentMoniker": "testinterface\\AddBook.Designer.cs",
+              "ToolTip": "C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\AddBook.Designer.cs",
+              "RelativeToolTip": "testinterface\\AddBook.Designer.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-30T10:39:04.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SearchStudent.cs",
+              "DocumentMoniker": "C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\SearchStudent.cs",
+              "RelativeDocumentMoniker": "testinterface\\SearchStudent.cs",
+              "ToolTip": "C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\SearchStudent.cs",
+              "RelativeToolTip": "testinterface\\SearchStudent.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAqwBwAAABgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-08T01:07:46.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SearchBooks.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\SearchBooks.cs",
+              "RelativeDocumentMoniker": "testinterface\\SearchBooks.cs",
+              "ToolTip": "C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\SearchBooks.cs [Design]",
+              "RelativeToolTip": "testinterface\\SearchBooks.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-08T01:02:30.851Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SearchBooks.cs",
+              "DocumentMoniker": "C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\SearchBooks.cs",
+              "RelativeDocumentMoniker": "testinterface\\SearchBooks.cs",
+              "ToolTip": "C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\SearchBooks.cs",
+              "RelativeToolTip": "testinterface\\SearchBooks.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-08T00:46:58.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\Program.cs",
+              "RelativeDocumentMoniker": "testinterface\\Program.cs",
+              "ToolTip": "C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\Program.cs",
+              "RelativeToolTip": "testinterface\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-08T00:44:05.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "bibleo.sql",
+              "DocumentMoniker": "C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\QueryDbFiles\\bibleo.sql",
+              "RelativeDocumentMoniker": "testinterface\\QueryDbFiles\\bibleo.sql",
+              "ToolTip": "C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\QueryDbFiles\\bibleo.sql",
+              "RelativeToolTip": "testinterface\\QueryDbFiles\\bibleo.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2024-09-08T00:24:01.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddStudent.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\AddStudent.cs",
+              "RelativeDocumentMoniker": "testinterface\\AddStudent.cs",
+              "ToolTip": "C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\AddStudent.cs [Design]",
+              "RelativeToolTip": "testinterface\\AddStudent.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-08T00:22:06.36Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddStudent.cs",
+              "DocumentMoniker": "C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\AddStudent.cs",
+              "RelativeDocumentMoniker": "testinterface\\AddStudent.cs",
+              "ToolTip": "C:\\Users\\stefa\\source\\repos\\bibleo\\testinterface\\AddStudent.cs",
+              "RelativeToolTip": "testinterface\\AddStudent.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAAgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-08T00:33:33.361Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
