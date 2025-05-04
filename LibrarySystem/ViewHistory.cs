@@ -11,7 +11,7 @@ namespace library
 {
     public partial class ViewHistory : Form
     {
-        private readonly string connectionString = "Data Source=NIHILIST\\SQLEXPRESS;Initial Catalog=bibliotheque;Integrated Security=True";
+        private readonly string connectionString = "Data Source=.\\SQLEXPRESS;Initial Catalog=bibliotheque;Integrated Security=True";
 
         public ViewHistory()
         {

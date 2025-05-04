@@ -24,7 +24,7 @@ namespace library
         
         private static void InitializeSQLServerDatabase()
         {
-            string connectionString = "Data Source=NIHILIST\\SQLEXPRESS;Initial Catalog=master;Integrated Security=True";
+            string connectionString = "Data Source=.\\SQLEXPRESS;Initial Catalog=master;Integrated Security=True";
             string dbName = "bibliotheque";
             
             try
@@ -54,7 +54,7 @@ namespace library
                     }
                     
                     // Now create tables in the new database
-                    connectionString = $"Data Source=NIHILIST\\SQLEXPRESS;Initial Catalog={dbName};Integrated Security=True";
+                    connectionString = $"Data Source=.\\SQLEXPRESS;Initial Catalog={dbName};Integrated Security=True";
                     
                     using (SqlConnection conn = new SqlConnection(connectionString))
                     {

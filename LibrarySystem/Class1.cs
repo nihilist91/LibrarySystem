@@ -5,7 +5,7 @@ namespace library
 {
     public static class OperationLogger
     {
-        private static readonly string connectionString = "Data Source=NIHILIST\\SQLEXPRESS;Initial Catalog=bibliotheque;Integrated Security=True";
+        private static readonly string connectionString = "Data Source=.\\SQLEXPRESS;Initial Catalog=bibliotheque;Integrated Security=True";
 
         public static void LogOperation(int userId, string operation, string details)
         {

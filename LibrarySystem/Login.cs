@@ -8,7 +8,7 @@ namespace library
 {
     public partial class Login : Form
     {
-        private readonly string connectionString = "Data Source=NIHILIST\\SQLEXPRESS;Initial Catalog=bibliotheque;Integrated Security=True";
+        private readonly string connectionString = "Data Source=.\\SQLEXPRESS;Initial Catalog=bibliotheque;Integrated Security=True";
         
         // Define color scheme - modern gradient colors
         private Color gradientStart = Color.FromArgb(0, 180, 170);    // Teal
